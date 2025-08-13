@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","18647","Deve realizar login com sucesso","","Wed Aug 13 20:47:29 BRT 2025","passed","Wed Aug 13 20:47:48 BRT 2025","","Testes de Login","Testes de Login","Deve realizar login com sucesso"
+"","4470","Deve exibir erro ao tentar cadastrar com e-mail já existente","","Wed Aug 13 20:46:57 BRT 2025","passed","Wed Aug 13 20:47:02 BRT 2025","","Testes de Cadastro","Testes de Cadastro","Deve exibir erro ao tentar cadastrar com e-mail já existente"
+"","9442","Deve ir para a página de criação de conta com sucesso","","Wed Aug 13 20:46:48 BRT 2025","passed","Wed Aug 13 20:46:57 BRT 2025","","Testes de Cadastro","Testes de Cadastro","Deve ir para a página de criação de conta com sucesso"
+"","5835","Deve exibir erro ao logar com credenciais inválidas","","Wed Aug 13 20:47:48 BRT 2025","passed","Wed Aug 13 20:47:54 BRT 2025","","Testes de Login","Testes de Login","Deve exibir erro ao logar com credenciais inválidas"
+"","16585","Deve realizar a compra de um produto com sucesso","","Wed Aug 13 20:47:10 BRT 2025","passed","Wed Aug 13 20:47:27 BRT 2025","","Testes de Compra","Testes de Compra","Deve realizar a compra de um produto com sucesso"

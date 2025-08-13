@@ -1,0 +1,6 @@
+{
+  "emailValido": "seu-email-aqui@teste.com",
+  "senhaValida": "SuaSenha@123",
+  "emailInvalido": "emailqualquer@errado.com",
+  "senhaInvalida": "senhaErrada"
+}

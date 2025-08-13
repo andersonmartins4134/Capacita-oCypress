@@ -1,0 +1,23 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755128849523' stop='1755128874020'>
+    <name>Testes de Login</name>
+    <title>Testes de Login</title>
+    <test-cases>
+        <test-case start='1755128849523' status='passed' stop='1755128868170'>
+            <name>Deve realizar login com sucesso</name>
+            <title>Deve realizar login com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755128868185' status='passed' stop='1755128874020'>
+            <name>Deve exibir erro ao logar com credenciais inválidas</name>
+            <title>Deve exibir erro ao logar com credenciais inválidas</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

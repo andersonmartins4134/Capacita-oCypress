@@ -1,0 +1,23 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755128808109' stop='1755128822035'>
+    <name>Testes de Cadastro</name>
+    <title>Testes de Cadastro</title>
+    <test-cases>
+        <test-case start='1755128808110' status='passed' stop='1755128817552'>
+            <name>Deve ir para a página de criação de conta com sucesso</name>
+            <title>Deve ir para a página de criação de conta com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755128817565' status='passed' stop='1755128822035'>
+            <name>Deve exibir erro ao tentar cadastrar com e-mail já existente</name>
+            <title>Deve exibir erro ao tentar cadastrar com e-mail já existente</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
